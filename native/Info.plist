@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleIdentifier</key>
+	<string>local.gorge.phonecapture</string>
+	<key>CFBundleName</key>
+	<string>峡谷参谋 iPhone 采集</string>
+	<key>NSCameraUsageDescription</key>
+	<string>获取您通过 USB 连接的 iPhone 屏幕，用于本地识别王者荣耀选人画面。</string>
+	<key>NSCameraUseContinuityCameraDeviceType</key>
+	<true/>
+</dict>
+</plist>

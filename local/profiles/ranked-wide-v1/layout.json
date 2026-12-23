@@ -1,0 +1,55 @@
+{
+  "id": "ranked-wide-v1",
+  "label": "这部 iPhone · 固定 BP 模板",
+  "sourceLabel": "你提供的排位 BP 截图",
+  "sourceSize": [
+    2868,
+    1320
+  ],
+  "analysisSize": [
+    2048,
+    943
+  ],
+  "sourceSha256": "d5bf75bbebe4b159e73f438d05e6190c7984d7c0a81d278740423d25b016f085",
+  "portraitRows": [
+    106,
+    258,
+    410,
+    562,
+    714
+  ],
+  "portraitX": {
+    "ally": 136,
+    "enemy": 1803
+  },
+  "portraitSize": 108,
+  "laneX": 118,
+  "laneOffsetY": -2,
+  "laneSize": 36,
+  "confirmationX": {
+    "ally": 170,
+    "enemy": 1836
+  },
+  "confirmationOffsetY": 88,
+  "confirmationSize": 42,
+  "banX": [
+    136,
+    199,
+    262,
+    325,
+    388,
+    1606,
+    1669,
+    1732,
+    1795,
+    1858
+  ],
+  "banY": 14,
+  "banSize": 56,
+  "banLockOffset": [
+    15,
+    44,
+    24,
+    21
+  ]
+}
